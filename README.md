@@ -65,8 +65,8 @@ Technical pairing guide and production-hardened firmware for connecting a DualSh
 
 - **Vice Head of Logistics — Microsoft Campus Club - MansNU** *(Aug 2026 – Present · Part-time)*  
   Leading logistics operations for club events, workshops, and technical sessions; coordinating venues, equipment, timelines, and cross-committee execution.
-- **Programming & Robotics Instructor — Next Gen Academy**  
-  Teaching programming, electronics, and hands-on robotics fundamentals to students through structured practical projects.
+- **Programming & Robotics Instructor — Next Gen Academy** *(Jun 2026 – Present · Full-time · Hybrid · Mansoura, Egypt)*  
+  Teaching programming, electronics, and hands-on robotics fundamentals to children and youth through practical projects (`ScratchJr`, `Scratch`, `HTML/CSS/JS`, `Python`, and `Arduino`).
 - **Hardware Member — MansNU Robotics Team** *(Sep 2026 – Present · Part-time)*  
   Designing custom schematics and PCB layouts (`EasyEDA`, `KiCad`, `Proteus`); wiring, soldering, and integrating `Arduino`/`ESP32` microcontrollers, sensors, actuators, and power systems; hands-on circuit prototyping and hardware debugging.
 - **Logistics Team Member — IEEE MNU SB** *(Nov 2025 – Present)*  
