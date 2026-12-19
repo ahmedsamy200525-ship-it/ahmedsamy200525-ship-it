@@ -11,21 +11,25 @@ Passionate about Embedded Systems, Robotics, IoT, RF Sensing, and Mechanical Des
 
 ## Featured Projects
 
-### 1. [ESP32-PS4-Controller-Configuration](https://github.com/ahmedsamy200525-ship-it/ESP32-PS4-Controller-Configuration)
-Complete technical guide and source code for pairing a Sony PS4 DualShock 4 controller with an ESP32 over Bluetooth via MAC address configuration (`SixaxisPairTool`).
-- **Context:** Built for the **Ball Collector Robot** (2nd Place — IEEE.MNU Competition, April 2026).
-- **Engineering Highlights:** Verified with `arduino-esp32` v2.0.17 & `PS4_Controller_Host`, hardware brownout mitigation with a `470μF` electrolytic decoupling capacitor on the ESP32 power rail, non-blocking connection tracking, and failsafe disconnect handling.
-- **Related Repo:** [Soccer-Robot-PS4-Control-ESP32.](https://github.com/ahmedsamy200525-ship-it/Soccer-Robot-PS4-Control-ESP32.)
+### 1. [FootPulse — Smart Kinetic Energy Harvester & IoT Monitor V1.0](https://github.com/ahmedsamy200525-ship-it/FootPulse-Smart-Kinetic-Energy-Harvester-IoT-Monitor-V1.0)
+A mechatronics energy-harvesting prototype converting mechanical vibrations/footsteps into electrical energy through a magnetic gearbox with an underdamped dynamic response and real-time ESP32-based IoT monitoring.
+- **Focus:** Bridging structural dynamics and sustainable self-powered IoT nodes.
 
-### 2. RuView Wi-Fi CSI (RF Transducer System)
+### 2. [DTMF Home Automation & Scalable IoT Controller (V1.0 → V2.0)](https://github.com/ahmedsamy200525-ship-it/Arduino-DTMF-Home-Automation-V1.0)
+- **V1.0 — [Arduino-DTMF-Home-Automation-V1.0](https://github.com/ahmedsamy200525-ship-it/Arduino-DTMF-Home-Automation-V1.0):** Secure, internet-free home automation using Arduino, DTMF decoding, GSM/SIM integration, authorized-access control, and manual button override.
+- **V2.0 — [Scalable-IoT-Controller-V2.0](https://github.com/ahmedsamy200525-ship-it/Scalable-IoT-Controller-Upgrading-DTMF-Systems-to-ESP32-Based-Smart-Monitoring-V2.0):** Hybrid upgrade scaling the legacy GSM-DTMF setup into an ESP32 IoT controller with real-time LCD/buzzer feedback.
+
+### 3. RuView Wi-Fi CSI (RF Transducer System)
 Non-contact Wi-Fi Channel State Information (CSI) presence and motion sensing prototype developed for IoT, Sensors, and DSP coursework at Mansoura National University.
 - **Hardware:** `2× ESP32-S3-N16R8` CSI receivers operating on fixed Channel 11 with TDM slot sharing (`--tdm-total 2`), plus a lab ground-truth camera pipeline (`YOLOv8n-Pose`).
 - **Edge Architecture:** Rust-based RuView server running in Docker on a local Edge Gateway — UDP `:5005` for raw CSI streams (~30–60 fps), HTTP `:3000` for API/UI control, and WebSocket `:3001` for live dashboard telemetry.
 - **Validation:** Achieved reliable presence and motion detection across two receivers (RSSI separability `AUC = 0.90` per frame, `0.97` per 100-frame window).
 
-### 3. [FootPulse — Smart Kinetic Energy Harvester & IoT Monitor V1.0](https://github.com/ahmedsamy200525-ship-it/FootPulse-Smart-Kinetic-Energy-Harvester-IoT-Monitor-V1.0)
-A mechatronics energy-harvesting prototype combining a magnetic gearbox with an underdamped dynamic response and real-time ESP32-based IoT monitoring.
-- **Focus:** Bridging structural dynamics and sustainable self-powered IoT nodes.
+### 4. [ESP32-PS4-Controller-Configuration](https://github.com/ahmedsamy200525-ship-it/ESP32-PS4-Controller-Configuration)
+Complete technical guide and source code for pairing a Sony PS4 DualShock 4 controller with an ESP32 over Bluetooth via MAC address configuration (`SixaxisPairTool`).
+- **Context:** Built for the **Ball Collector Robot** (2nd Place — IEEE.MNU Competition, April 2026).
+- **Engineering Highlights:** Verified with `arduino-esp32` v2.0.17 & `PS4_Controller_Host`, hardware brownout mitigation with a `470μF` electrolytic decoupling capacitor on the ESP32 power rail, non-blocking connection tracking, `nullptr` guards, and failsafe disconnect/timeout handling.
+- **Related Repo:** [Soccer-Robot-PS4-Control-ESP32.](https://github.com/ahmedsamy200525-ship-it/Soccer-Robot-PS4-Control-ESP32.)
 
 ---
 
@@ -42,8 +46,6 @@ A mechatronics energy-harvesting prototype combining a magnetic gearbox with an 
 
 ## More Public Repositories
 
-- **[Scalable-IoT-Controller-V2.0](https://github.com/ahmedsamy200525-ship-it/Scalable-IoT-Controller-Upgrading-DTMF-Systems-to-ESP32-Based-Smart-Monitoring-V2.0)** — Upgrading legacy GSM-DTMF automation to an ESP32 hybrid IoT controller with real-time LCD/buzzer feedback.
-- **[Arduino-DTMF-Home-Automation-V1.0](https://github.com/ahmedsamy200525-ship-it/Arduino-DTMF-Home-Automation-V1.0)** — Internet-free home automation using Arduino, DTMF decoding, GSM/SIM, and manual button override.
 - **[esp32-music-backend](https://github.com/ahmedsamy200525-ship-it/esp32-music-backend)** — C++ backend for ESP32 audio/music control.
 
 ---
