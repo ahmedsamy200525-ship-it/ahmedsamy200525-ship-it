@@ -1,46 +1,57 @@
 # Ahmed Samy
 
 **Mechatronics Engineering Student (Level 300) · Mansoura National University, Egypt**  
-Passionate about Embedded Systems, Robotics, IoT, RF Sensing, and Mechanical Design.
+Building **Embedded Systems, IoT Hardware, Robotics & Kinetic Energy Prototypes** from schematic to firmware.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--samy-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ahmed-samy-606036333)
-[![GitHub](https://img.shields.io/badge/GitHub-ahmedsamy200525--ship--it-181717?style=flat-square&logo=github)](https://github.com/ahmedsamy200525-ship-it)
-[![Email](https://img.shields.io/badge/Email-ahmedsamy200525%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ahmedsamy200525@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--samy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-samy-606036333)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedsamy200525@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedsamy200525-ship-it)
+
+> **At a Glance:** Embedded/IoT Builder (`ESP32` / `Arduino` / `C++` / `Python`) · **2nd Place** IEEE.MNU Competition (2026) · Programming & Robotics Instructor · Vice Head of Logistics, Microsoft Campus Club MNU
 
 ---
 
 ## Featured Projects
 
 ### 1. [FootPulse — Smart Kinetic Energy Harvester & IoT Monitor V1.0](https://github.com/ahmedsamy200525-ship-it/FootPulse-Smart-Kinetic-Energy-Harvester-IoT-Monitor-V1.0)
-A mechatronics energy-harvesting prototype converting mechanical vibrations/footsteps into electrical energy through a magnetic gearbox with an underdamped dynamic response and real-time ESP32-based IoT monitoring.
-- **Focus:** Bridging structural dynamics and sustainable self-powered IoT nodes.
+`C++` `ESP32` `Mechatronics` `Energy Harvesting` `IoT`
 
-### 2. [DTMF Home Automation & Scalable IoT Controller (V1.0 → V2.0)](https://github.com/ahmedsamy200525-ship-it/Arduino-DTMF-Home-Automation-V1.0)
-- **V1.0 — [Arduino-DTMF-Home-Automation-V1.0](https://github.com/ahmedsamy200525-ship-it/Arduino-DTMF-Home-Automation-V1.0):** Secure, internet-free home automation using Arduino, DTMF decoding, GSM/SIM integration, authorized-access control, and manual button override.
-- **V2.0 — [Scalable-IoT-Controller-V2.0](https://github.com/ahmedsamy200525-ship-it/Scalable-IoT-Controller-Upgrading-DTMF-Systems-to-ESP32-Based-Smart-Monitoring-V2.0):** Hybrid upgrade scaling the legacy GSM-DTMF setup into an ESP32 IoT controller with real-time LCD/buzzer feedback.
+Converts mechanical vibrations and footsteps into electrical energy using a **magnetic gearbox** with an underdamped dynamic response, paired with **ESP32-based real-time IoT monitoring**.
+- Bridges structural dynamics and sustainable self-powered IoT nodes.
 
-### 3. RuView Wi-Fi CSI (RF Transducer System)
-Non-contact Wi-Fi Channel State Information (CSI) presence and motion sensing prototype developed for IoT, Sensors, and DSP coursework at Mansoura National University.
-- **Hardware:** `2× ESP32-S3-N16R8` CSI receivers operating on fixed Channel 11 with TDM slot sharing (`--tdm-total 2`), plus a lab ground-truth camera pipeline (`YOLOv8n-Pose`).
-- **Edge Architecture:** Rust-based RuView server running in Docker on a local Edge Gateway — UDP `:5005` for raw CSI streams (~30–60 fps), HTTP `:3000` for API/UI control, and WebSocket `:3001` for live dashboard telemetry.
-- **Validation:** Achieved reliable presence and motion detection across two receivers (RSSI separability `AUC = 0.90` per frame, `0.97` per 100-frame window).
+### 2. [DTMF Home Automation & Scalable IoT Controller (V1.0 → V2.0)](https://github.com/ahmedsamy200525-ship-it/Scalable-IoT-Controller-Upgrading-DTMF-Systems-to-ESP32-Based-Smart-Monitoring-V2.0)
+`C++` `Arduino` `ESP32` `GSM/SIM` `DTMF` `Smart Home`
+
+Iterative hardware-software progression from an offline GSM-DTMF controller to a modern ESP32 IoT node:
+- **V1.0 — [Arduino-DTMF-Home-Automation-V1.0](https://github.com/ahmedsamy200525-ship-it/Arduino-DTMF-Home-Automation-V1.0):** Internet-free remote appliance control via mobile calls, authorized-access security, GSM/SIM integration, and manual button override.
+- **V2.0 — [Scalable-IoT-Controller-V2.0](https://github.com/ahmedsamy200525-ship-it/Scalable-IoT-Controller-Upgrading-DTMF-Systems-to-ESP32-Based-Smart-Monitoring-V2.0):** Hybrid upgrade scaling the legacy architecture to ESP32 with real-time LCD and buzzer status feedback.
+
+### 3. RuView Wi-Fi CSI — RF Transducer System *(University R&D Prototype)*
+`ESP32-S3` `Wi-Fi CSI` `Docker` `Rust Gateway` `UDP / WebSocket`
+
+Non-contact human presence and motion sensing prototype for IoT, Sensors, and DSP coursework at Mansoura National University.
+- **Hardware & Protocol:** `2× ESP32-S3-N16R8` receivers on Channel 11 with TDM slot sharing (`--tdm-total 2`), validated against a lab camera ground-truth pipeline (`YOLOv8n-Pose`).
+- **Edge Stack:** Dockerized Rust server streaming raw CSI over UDP `:5005` (~30–60 fps), HTTP `:3000` API/UI, and WebSocket `:3001` live telemetry.
+- **Measured Result:** Reliable two-node presence/motion detection (`AUC = 0.90` per frame, `0.97` per 100-frame window).
 
 ### 4. [ESP32-PS4-Controller-Configuration](https://github.com/ahmedsamy200525-ship-it/ESP32-PS4-Controller-Configuration)
-Complete technical guide and source code for pairing a Sony PS4 DualShock 4 controller with an ESP32 over Bluetooth via MAC address configuration (`SixaxisPairTool`).
-- **Context:** Built for the **Ball Collector Robot** (2nd Place — IEEE.MNU Competition, April 2026).
-- **Engineering Highlights:** Verified with `arduino-esp32` v2.0.17 & `PS4_Controller_Host`, hardware brownout mitigation with a `470μF` electrolytic decoupling capacitor on the ESP32 power rail, non-blocking connection tracking, `nullptr` guards, and failsafe disconnect/timeout handling.
-- **Related Repo:** [Soccer-Robot-PS4-Control-ESP32.](https://github.com/ahmedsamy200525-ship-it/Soccer-Robot-PS4-Control-ESP32.)
+`C++` `ESP32` `Bluetooth` `Robotics` `Failsafe`
+
+Technical pairing guide and production-hardened firmware for connecting a DualShock 4 controller to an ESP32 (`SixaxisPairTool`).
+- **Award:** Built for the **Ball Collector Robot** — **2nd Place**, IEEE.MNU Competition (April 2026).
+- **Engineering Rigor:** Verified on `arduino-esp32` v2.0.17 & `PS4_Controller_Host`, `470μF` power-rail decoupling against brownouts, `nullptr` guards, non-blocking `millis()` telemetry, and `500 ms` disconnect failsafe (`stopOutputs()`).
+- **Related Firmware:** [Soccer-Robot-PS4-Control-ESP32.](https://github.com/ahmedsamy200525-ship-it/Soccer-Robot-PS4-Control-ESP32.)
 
 ---
 
-## Technical Skills
+## Technical Stack
 
-| Category | Tools & Technologies |
+| Domain | Tools & Technologies |
 | :--- | :--- |
-| **Embedded & IoT** | Arduino, ESP32 / ESP32-S3 / ESP8266, Bluetooth, Wi-Fi CSI, UDP / WebSocket / MQTT |
-| **Electronics & PCB** | EasyEDA (primary), KiCad, Proteus, Schematic Design, Soldering & Hardware Debugging |
+| **Embedded & IoT** | ESP32 / ESP32-S3 / ESP8266, Arduino, Bluetooth, Wi-Fi CSI, GSM/DTMF, UDP / WebSocket / MQTT |
+| **Electronics & PCB** | EasyEDA (primary), KiCad, Proteus, Schematic Capture, Soldering & Hardware Debugging |
 | **Mechanical & CAD** | SolidWorks, Mechanical Design, Power Transmission, Kinetic Energy Harvesting |
-| **Software & Languages** | C++, Python, Git & GitHub, Docker (Edge Gateways) |
+| **Software & Workflow** | C++, Python, Git & GitHub, Docker (Edge Gateways) |
 
 ---
 
@@ -50,7 +61,7 @@ Complete technical guide and source code for pairing a Sony PS4 DualShock 4 cont
 
 ---
 
-## Roles & Leadership
+## Experience & Leadership
 
 - **Programming & Robotics Instructor** — Next Gen Academy
 - **Vice Head of Logistics** — Microsoft Campus Club, Mansoura National University
@@ -60,7 +71,9 @@ Complete technical guide and source code for pairing a Sony PS4 DualShock 4 cont
 
 ---
 
-## Connect
+## Contact
+
+Open to **Mechatronics, Embedded Systems, and IoT engineering opportunities & collaborations.**
 
 - **LinkedIn:** [linkedin.com/in/ahmed-samy-606036333](https://www.linkedin.com/in/ahmed-samy-606036333)
 - **Email:** [ahmedsamy200525@gmail.com](mailto:ahmedsamy200525@gmail.com)
