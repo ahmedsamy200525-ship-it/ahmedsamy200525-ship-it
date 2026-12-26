@@ -12,14 +12,14 @@ Building electronics and robotics systems since 2017 (ISEF Search & Rescue Robot
 
 ## Core Toolkit
 - **Electronics & PCB Design:** EasyEDA (Primary), KiCad, Proteus, Schematic Capture, Single / 2-Layer Layout, Gerber & BOM Export, THT Soldering *(expanding into SMD)*
-- **Embedded & Programming:** Arduino, ESP32, ESP32-S3, C++, Python, HTML / CSS, UART, Bluetooth, NRF24L01
-- **Mechanical & Systems:** SolidWorks, Sensors, IoT, DSP, Docker, Git
+- **Embedded & Programming:** Arduino, ESP32, ESP32-S3, C++, Python, HTML / CSS, UART, Bluetooth Classic, GSM/SIM800L, NRF24L01
+- **Mechanical & Systems:** SolidWorks, Sensors, IoT, Docker, Git
 
 ## Selected Projects
-1. **[FootPulse](https://github.com/ahmedsamy200525-ship-it/FootPulse-Smart-Kinetic-Energy-Harvester-IoT-Monitor-V1.0)** — Press-to-power energy harvesting system (**V1.0:** rack-and-pinion with 4 parallel springs + ESP32 & 5V buck converter; Proteus simulation uses Uno/7805 for modeling only. **V2.0 (in progress):** magnetic gearbox + ESP32); power-management schematic and PCB layout (EasyEDA/KiCad).
-2. **DTMF Smart Home** ([V1.0](https://github.com/ahmedsamy200525-ship-it/Arduino-DTMF-Home-Automation-V1.0) · [V2.0](https://github.com/ahmedsamy200525-ship-it/Scalable-IoT-Controller-Upgrading-DTMF-Systems-to-ESP32-Based-Smart-Monitoring-V2.0)) — Implemented DTMF remote home automation prototype; full schematic capture, PCB layout, and THT Gerber outputs.
-3. **[RuView (Transducer System)](https://github.com/ahmedsamy200525-ship-it/RuView-2Node-ESP32S3-Setup)** — Implemented non-contact Wi-Fi CSI beneath-rubble presence & motion sensing (2× ESP32-S3-N16R8 TDM, classic ESP32/EZVIZ ground truth, Rust/Docker edge gateway).
-4. **[ESP32-PS4 Controller Configuration](https://github.com/ahmedsamy200525-ship-it/ESP32-PS4-Controller-Configuration)** — Ball Collector competition robot (**2nd Place, 4th Engineering Forum & 1st International Forum, MNU**); 500 ms non-blocking failsafe and 470μF power-rail decoupling. Related firmware: [Soccer-Robot-PS4-Control-ESP32.](https://github.com/ahmedsamy200525-ship-it/Soccer-Robot-PS4-Control-ESP32.)
+1. **[FootPulse](https://github.com/ahmedsamy200525-ship-it/FootPulse-Smart-Kinetic-Energy-Harvester-IoT-Monitor-V1.0)** — Press-to-power energy harvesting system (**V1.0:** rack-and-pinion with 4 parallel springs + ESP32 & 5V buck converter; Proteus simulation uses Uno/7805 for modeling only. **V2.0 (in progress):** magnetic gearbox + ESP32); power-management schematic designed (PCB layout pending finalization).
+2. **DTMF Smart Home** ([V1.0](https://github.com/ahmedsamy200525-ship-it/Arduino-DTMF-Home-Automation-V1.0) · [V2.0](https://github.com/ahmedsamy200525-ship-it/Scalable-IoT-Controller-Upgrading-DTMF-Systems-to-ESP32-Based-Smart-Monitoring-V2.0)) — Implemented DTMF remote home automation prototype; full schematic capture, PCB layout, and THT Gerber outputs (V2.0 UART level-shifting revision documented in repo).
+3. **[RuView (Transducer System)](https://github.com/ahmedsamy200525-ship-it/RuView-2Node-ESP32S3-Setup)** — Non-contact Wi-Fi CSI **indoor** presence & motion sensing prototype targeting search-and-rescue applications (2× ESP32-S3-N16R8 TDM, classic ESP32/EZVIZ ground truth, Rust/Docker edge gateway).
+4. **[Soccer Robot — PS4 Control (ESP32)](https://github.com/ahmedsamy200525-ship-it/Soccer-Robot-PS4-Control-ESP32.)** — Ball Collector competition robot (**2nd Place, 4th Engineering Forum & 1st International Forum, MNU**, representing IEEE MNU Student Branch); paired via [ESP32-PS4 Controller Configuration](https://github.com/ahmedsamy200525-ship-it/ESP32-PS4-Controller-Configuration) with 500 ms non-blocking failsafe and buck/470μF power stabilization.
 5. **Search & Rescue Robot (ISEF 2017–2022, National Finals)** — Pre-university collapsed building victim detection prototype (Arduino Uno/Nano, flame/gas sensors, A/V camera; NRF24L01 → UART/Bluetooth).
 
 ## Teaching & Student Organizations
