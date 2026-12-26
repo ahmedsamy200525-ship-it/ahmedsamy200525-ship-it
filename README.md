@@ -11,7 +11,7 @@ Building electronics and robotics systems since 2017 (ISEF Search & Rescue Robot
 - **Availability:** Open to remote/freelance PCB design, schematic capture, embedded systems, IoT & robotics projects
 
 ## Core Toolkit
-- **Electronics & PCB Design:** EasyEDA (Primary), KiCad, Proteus, Schematic Capture, Single / 2-Layer Layout, Gerber & BOM Export, THT Soldering *(expanding into SMD)*
+- **Electronics & PCB Design:** EasyEDA, KiCad, Proteus, Schematic Capture, Single / 2-Layer Layout, Gerber & BOM Export, THT Soldering *(expanding into SMD)*
 - **Embedded & Programming:** Arduino, ESP32, ESP32-S3, C++, Python, HTML / CSS, UART, Bluetooth Classic, GSM/SIM800L, NRF24L01
 - **Mechanical & Systems:** SolidWorks, Sensors, IoT, Docker, Git
 
